@@ -42,3 +42,4 @@ alias ll='eza -lah --group-directories-first'
 alias la='eza -la --group-directories-first'
 alias l='eza -l --group-directories-first'
 alias ..="cd .."
+alias hermes='podman run -it --rm --network host -v ~/.hermes:/opt/data:Z  docker.io/nousresearch/hermes-agent:latest'
